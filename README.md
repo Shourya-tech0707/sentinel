@@ -11,7 +11,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.10-F7931E?logo=scikitlearn&logoColor=white)
 ![Mosquitto](https://img.shields.io/badge/Mosquitto-MQTT_3.1.1-3C5280?logo=eclipsemosquitto&logoColor=white)
 
-[Try the browser demo](https://shourya-tech0707.github.io/sentinel/) · [Run the full project](#installation--setup-windows-powershell) · [Evaluation report](ai_engine/models/evaluation_report.json)
+[Open SENTINEL](https://sentinel-production-49e77e38.up.railway.app/) &middot; [Optional browser demo](https://shourya-tech0707.github.io/sentinel/) · [Run the full project](#installation--setup-windows-powershell) · [Evaluation report](ai_engine/models/evaluation_report.json)
 
 ![SENTINEL demo showing priority alerts and connected devices](docs/screenshots/overview.png)
 
@@ -20,6 +20,8 @@
 SENTINEL tracks five simulated IoT devices. A user can see when a device stops reporting, investigate unusual readings and acknowledge or resolve an alert. A camera sending more data than usual, for example, can prompt the user to check for unexpected streaming.
 
 **Choose a version**
+
+- The hosted app uses FastAPI and persistent SQLite storage. Create a new account to register devices. Devices stay offline until a telemetry source is configured. The hosted instance has no MQTT feed. For the full monitoring pipeline, follow the local setup below.
 
 - The GitHub Pages demo runs in your browser with sample data. Use fictional details. The files at the repository root keep this earlier demo available.
 - The full project runs locally. React talks to FastAPI, Mosquitto carries authenticated readings, and SQLite stores device and alert history. The simulator and models run without physical hardware.
