@@ -1,0 +1,10 @@
+{
+  "_comment": "Explicit local development mapping (Milestone B8). Copy to backend/device_mappings.local.json (Git-ignored). Each simulator device uses its own MQTT credentials (sentinel_dev_00X) to publish strictly to sentinel/devices/DEV-00X/telemetry. Ownership is always resolved from the database — never from telemetry.",
+  "mappings": {
+    "DEV-001": { "target_device_id": "DEV-001", "device_type": "Smart Camera" },
+    "DEV-002": { "target_device_id": "DEV-002", "device_type": "Smart Lock" },
+    "DEV-003": { "target_device_id": "DEV-003", "device_type": "Temperature Sensor" },
+    "DEV-004": { "target_device_id": "DEV-004", "device_type": "Smart Energy Meter" },
+    "DEV-005": { "target_device_id": "DEV-005", "device_type": "Industrial Sensor" }
+  }
+}

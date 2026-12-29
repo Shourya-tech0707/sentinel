@@ -1,0 +1,69 @@
+/* SENTINEL Interactive Liquid Aurora + Magnetic Waves Background */
+
+.interactive-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+  /* Static light-mode gradient fallback if Canvas/JS is unavailable */
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 80%, rgba(199, 226, 255, 0.72) 0%, transparent 65%),
+    radial-gradient(ellipse 75% 58% at 80% 72%, rgba(118, 181, 255, 0.36) 0%, transparent 65%),
+    linear-gradient(180deg, #ffffff 0%, #f0f7ff 56%, #c7e2ff 100%);
+}
+
+html[data-theme='dark'] .interactive-bg {
+  /* Static dark-mode gradient fallback */
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 82%, rgba(29, 78, 216, 0.34) 0%, transparent 65%),
+    radial-gradient(ellipse 70% 55% at 82% 70%, rgba(56, 189, 248, 0.16) 0%, transparent 65%),
+    linear-gradient(180deg, #030712 0%, #07152f 58%, #0b2860 100%);
+}
+
+.interactive-bg__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* Soft subtle veil ensuring crisp readability over flowing waves */
+.interactive-bg__readability-veil {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 58% 48% at 50% 42%,
+    rgba(255, 255, 255, 0.24) 0%,
+    transparent 78%
+  );
+  transition: opacity 0.35s ease;
+}
+
+html[data-theme='dark'] .interactive-bg__readability-veil {
+  background: radial-gradient(
+    ellipse 58% 48% at 50% 42%,
+    rgba(3, 7, 18, 0.26) 0%,
+    transparent 78%
+  );
+}
+
+/* Page-specific readability softening for Dashboard & Analytics */
+.interactive-bg--minimal .interactive-bg__readability-veil {
+  background: rgba(240, 247, 255, 0.42);
+}
+
+html[data-theme='dark'] .interactive-bg--minimal .interactive-bg__readability-veil {
+  background: rgba(3, 7, 18, 0.48);
+}
+
+/* Static reduced-motion fallback keeps clean gradient & gentle static waves visible */
+@media (prefers-reduced-motion: reduce) {
+  .interactive-bg__readability-veil {
+    transition: none;
+  }
+}

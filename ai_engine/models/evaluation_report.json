@@ -1,0 +1,1941 @@
+{
+  "model_version": "iforest-2.0.0",
+  "evaluated_at": "2026-12-29T18:37:04.775063Z",
+  "dataset_note": "Synthetic simulator data ONLY \u2014 validation seeds, long-run seeds, and final untouched test seed are completely separate from training. Does NOT represent real-world accuracy.",
+  "validation_seeds": [
+    2001,
+    3001,
+    4001,
+    5001,
+    6001
+  ],
+  "long_run_seeds": [
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108,
+    9109,
+    9110
+  ],
+  "test_seed": 77777,
+  "validation": {
+    "Smart Camera": {
+      "seeds": [
+        2001,
+        3001,
+        4001,
+        5001,
+        6001
+      ],
+      "aggregate": {
+        "ml_only": {
+          "avg_precision": 0.8689,
+          "avg_recall": 1.0,
+          "avg_f1_score": 0.9296,
+          "avg_false_positive_rate": 0.076,
+          "total_false_positives": 76,
+          "total_confusion_matrix": {
+            "tn": 924,
+            "fp": 76,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "rule_only": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "combined": {
+          "avg_precision": 0.8689,
+          "avg_recall": 1.0,
+          "avg_f1_score": 0.9296,
+          "avg_false_positive_rate": 0.076,
+          "total_false_positives": 76,
+          "total_confusion_matrix": {
+            "tn": 924,
+            "fp": 76,
+            "fn": 0,
+            "tp": 500
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 2001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.8621,
+            "recall": 1.0,
+            "f1_score": 0.9259,
+            "false_positive_rate": 0.08,
+            "false_positives": 16,
+            "confusion_matrix": {
+              "tn": 184,
+              "fp": 16,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.8621,
+            "recall": 1.0,
+            "f1_score": 0.9259,
+            "false_positive_rate": 0.08,
+            "false_positives": 16,
+            "confusion_matrix": {
+              "tn": 184,
+              "fp": 16,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 3001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.8696,
+            "recall": 1.0,
+            "f1_score": 0.9302,
+            "false_positive_rate": 0.075,
+            "false_positives": 15,
+            "confusion_matrix": {
+              "tn": 185,
+              "fp": 15,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.8696,
+            "recall": 1.0,
+            "f1_score": 0.9302,
+            "false_positive_rate": 0.075,
+            "false_positives": 15,
+            "confusion_matrix": {
+              "tn": 185,
+              "fp": 15,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 4001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.8772,
+            "recall": 1.0,
+            "f1_score": 0.9346,
+            "false_positive_rate": 0.07,
+            "false_positives": 14,
+            "confusion_matrix": {
+              "tn": 186,
+              "fp": 14,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.8772,
+            "recall": 1.0,
+            "f1_score": 0.9346,
+            "false_positive_rate": 0.07,
+            "false_positives": 14,
+            "confusion_matrix": {
+              "tn": 186,
+              "fp": 14,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 5001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.9091,
+            "recall": 1.0,
+            "f1_score": 0.9524,
+            "false_positive_rate": 0.05,
+            "false_positives": 10,
+            "confusion_matrix": {
+              "tn": 190,
+              "fp": 10,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.9091,
+            "recall": 1.0,
+            "f1_score": 0.9524,
+            "false_positive_rate": 0.05,
+            "false_positives": 10,
+            "confusion_matrix": {
+              "tn": 190,
+              "fp": 10,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 6001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.8264,
+            "recall": 1.0,
+            "f1_score": 0.905,
+            "false_positive_rate": 0.105,
+            "false_positives": 21,
+            "confusion_matrix": {
+              "tn": 179,
+              "fp": 21,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.8264,
+            "recall": 1.0,
+            "f1_score": 0.905,
+            "false_positive_rate": 0.105,
+            "false_positives": 21,
+            "confusion_matrix": {
+              "tn": 179,
+              "fp": 21,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        }
+      ]
+    },
+    "Smart Lock": {
+      "seeds": [
+        2001,
+        3001,
+        4001,
+        5001,
+        6001
+      ],
+      "aggregate": {
+        "ml_only": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "rule_only": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "combined": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 2001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 3001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 4001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 5001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 6001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        }
+      ]
+    },
+    "Temperature Sensor": {
+      "seeds": [
+        2001,
+        3001,
+        4001,
+        5001,
+        6001
+      ],
+      "aggregate": {
+        "ml_only": {
+          "avg_precision": 0.9922,
+          "avg_recall": 1.0,
+          "avg_f1_score": 0.996,
+          "avg_false_positive_rate": 0.004,
+          "total_false_positives": 4,
+          "total_confusion_matrix": {
+            "tn": 996,
+            "fp": 4,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "rule_only": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "combined": {
+          "avg_precision": 0.9922,
+          "avg_recall": 1.0,
+          "avg_f1_score": 0.996,
+          "avg_false_positive_rate": 0.004,
+          "total_false_positives": 4,
+          "total_confusion_matrix": {
+            "tn": 996,
+            "fp": 4,
+            "fn": 0,
+            "tp": 500
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 2001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 3001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 4001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.9709,
+            "recall": 1.0,
+            "f1_score": 0.9852,
+            "false_positive_rate": 0.015,
+            "false_positives": 3,
+            "confusion_matrix": {
+              "tn": 197,
+              "fp": 3,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.9709,
+            "recall": 1.0,
+            "f1_score": 0.9852,
+            "false_positive_rate": 0.015,
+            "false_positives": 3,
+            "confusion_matrix": {
+              "tn": 197,
+              "fp": 3,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 5001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 6001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.9901,
+            "recall": 1.0,
+            "f1_score": 0.995,
+            "false_positive_rate": 0.005,
+            "false_positives": 1,
+            "confusion_matrix": {
+              "tn": 199,
+              "fp": 1,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.9901,
+            "recall": 1.0,
+            "f1_score": 0.995,
+            "false_positive_rate": 0.005,
+            "false_positives": 1,
+            "confusion_matrix": {
+              "tn": 199,
+              "fp": 1,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        }
+      ]
+    },
+    "Smart Energy Meter": {
+      "seeds": [
+        2001,
+        3001,
+        4001,
+        5001,
+        6001
+      ],
+      "aggregate": {
+        "ml_only": {
+          "avg_precision": 0.9587,
+          "avg_recall": 1.0,
+          "avg_f1_score": 0.9774,
+          "avg_false_positive_rate": 0.025,
+          "total_false_positives": 25,
+          "total_confusion_matrix": {
+            "tn": 975,
+            "fp": 25,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "rule_only": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "combined": {
+          "avg_precision": 0.9587,
+          "avg_recall": 1.0,
+          "avg_f1_score": 0.9774,
+          "avg_false_positive_rate": 0.025,
+          "total_false_positives": 25,
+          "total_confusion_matrix": {
+            "tn": 975,
+            "fp": 25,
+            "fn": 0,
+            "tp": 500
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 2001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 3001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 4001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.9804,
+            "recall": 1.0,
+            "f1_score": 0.9901,
+            "false_positive_rate": 0.01,
+            "false_positives": 2,
+            "confusion_matrix": {
+              "tn": 198,
+              "fp": 2,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.9804,
+            "recall": 1.0,
+            "f1_score": 0.9901,
+            "false_positive_rate": 0.01,
+            "false_positives": 2,
+            "confusion_matrix": {
+              "tn": 198,
+              "fp": 2,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 5001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 6001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 0.813,
+            "recall": 1.0,
+            "f1_score": 0.8969,
+            "false_positive_rate": 0.115,
+            "false_positives": 23,
+            "confusion_matrix": {
+              "tn": 177,
+              "fp": 23,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 0.813,
+            "recall": 1.0,
+            "f1_score": 0.8969,
+            "false_positive_rate": 0.115,
+            "false_positives": 23,
+            "confusion_matrix": {
+              "tn": 177,
+              "fp": 23,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        }
+      ]
+    },
+    "Industrial Sensor": {
+      "seeds": [
+        2001,
+        3001,
+        4001,
+        5001,
+        6001
+      ],
+      "aggregate": {
+        "ml_only": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "rule_only": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        },
+        "combined": {
+          "avg_precision": 1.0,
+          "avg_recall": 1.0,
+          "avg_f1_score": 1.0,
+          "avg_false_positive_rate": 0.0,
+          "total_false_positives": 0,
+          "total_confusion_matrix": {
+            "tn": 1000,
+            "fp": 0,
+            "fn": 0,
+            "tp": 500
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 2001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 3001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 4001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 5001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        },
+        {
+          "seed": 6001,
+          "test_samples": 300,
+          "normal_samples": 200,
+          "abnormal_samples": 100,
+          "ml_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "rule_only": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          },
+          "combined": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "false_positive_rate": 0.0,
+            "false_positives": 0,
+            "confusion_matrix": {
+              "tn": 200,
+              "fp": 0,
+              "fn": 0,
+              "tp": 100
+            }
+          }
+        }
+      ]
+    }
+  },
+  "long_running": {
+    "Smart Camera": {
+      "seeds": [
+        9101,
+        9102,
+        9103,
+        9104,
+        9105,
+        9106,
+        9107,
+        9108,
+        9109,
+        9110
+      ],
+      "normal_steps_per_seed": 600,
+      "abnormal_steps_per_seed": 200,
+      "post50_ml_fpr": 0.0,
+      "post50_ml_false_positives": 0,
+      "post50_normal_samples": 5500,
+      "recovery_abnormal_ml_recall": 1.0,
+      "recovery_post_restore_ml_fpr": 0.0425,
+      "ml_only": {
+        "precision": 0.9403,
+        "recall": 1.0,
+        "f1_score": 0.9692,
+        "false_positive_rate": 0.0212,
+        "false_positives": 127,
+        "confusion_matrix": {
+          "tn": 5873,
+          "fp": 127,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 6000,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "combined": {
+        "precision": 0.9403,
+        "recall": 1.0,
+        "f1_score": 0.9692,
+        "false_positive_rate": 0.0212,
+        "false_positives": 127,
+        "confusion_matrix": {
+          "tn": 5873,
+          "fp": 127,
+          "fn": 0,
+          "tp": 2000
+        }
+      }
+    },
+    "Smart Lock": {
+      "seeds": [
+        9101,
+        9102,
+        9103,
+        9104,
+        9105,
+        9106,
+        9107,
+        9108,
+        9109,
+        9110
+      ],
+      "normal_steps_per_seed": 600,
+      "abnormal_steps_per_seed": 200,
+      "post50_ml_fpr": 0.0,
+      "post50_ml_false_positives": 0,
+      "post50_normal_samples": 5500,
+      "recovery_abnormal_ml_recall": 1.0,
+      "recovery_post_restore_ml_fpr": 0.0,
+      "ml_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 6000,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 6000,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "combined": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 6000,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2000
+        }
+      }
+    },
+    "Temperature Sensor": {
+      "seeds": [
+        9101,
+        9102,
+        9103,
+        9104,
+        9105,
+        9106,
+        9107,
+        9108,
+        9109,
+        9110
+      ],
+      "normal_steps_per_seed": 600,
+      "abnormal_steps_per_seed": 200,
+      "post50_ml_fpr": 0.0255,
+      "post50_ml_false_positives": 140,
+      "post50_normal_samples": 5500,
+      "recovery_abnormal_ml_recall": 1.0,
+      "recovery_post_restore_ml_fpr": 0.01,
+      "ml_only": {
+        "precision": 0.9346,
+        "recall": 1.0,
+        "f1_score": 0.9662,
+        "false_positive_rate": 0.0233,
+        "false_positives": 140,
+        "confusion_matrix": {
+          "tn": 5860,
+          "fp": 140,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 6000,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "combined": {
+        "precision": 0.9346,
+        "recall": 1.0,
+        "f1_score": 0.9662,
+        "false_positive_rate": 0.0233,
+        "false_positives": 140,
+        "confusion_matrix": {
+          "tn": 5860,
+          "fp": 140,
+          "fn": 0,
+          "tp": 2000
+        }
+      }
+    },
+    "Smart Energy Meter": {
+      "seeds": [
+        9101,
+        9102,
+        9103,
+        9104,
+        9105,
+        9106,
+        9107,
+        9108,
+        9109,
+        9110
+      ],
+      "normal_steps_per_seed": 600,
+      "abnormal_steps_per_seed": 200,
+      "post50_ml_fpr": 0.0211,
+      "post50_ml_false_positives": 116,
+      "post50_normal_samples": 5500,
+      "recovery_abnormal_ml_recall": 1.0,
+      "recovery_post_restore_ml_fpr": 0.0425,
+      "ml_only": {
+        "precision": 0.943,
+        "recall": 1.0,
+        "f1_score": 0.9706,
+        "false_positive_rate": 0.0202,
+        "false_positives": 121,
+        "confusion_matrix": {
+          "tn": 5879,
+          "fp": 121,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 6000,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "combined": {
+        "precision": 0.943,
+        "recall": 1.0,
+        "f1_score": 0.9706,
+        "false_positive_rate": 0.0202,
+        "false_positives": 121,
+        "confusion_matrix": {
+          "tn": 5879,
+          "fp": 121,
+          "fn": 0,
+          "tp": 2000
+        }
+      }
+    },
+    "Industrial Sensor": {
+      "seeds": [
+        9101,
+        9102,
+        9103,
+        9104,
+        9105,
+        9106,
+        9107,
+        9108,
+        9109,
+        9110
+      ],
+      "normal_steps_per_seed": 600,
+      "abnormal_steps_per_seed": 200,
+      "post50_ml_fpr": 0.0002,
+      "post50_ml_false_positives": 1,
+      "post50_normal_samples": 5500,
+      "recovery_abnormal_ml_recall": 1.0,
+      "recovery_post_restore_ml_fpr": 0.0,
+      "ml_only": {
+        "precision": 0.998,
+        "recall": 1.0,
+        "f1_score": 0.999,
+        "false_positive_rate": 0.0007,
+        "false_positives": 4,
+        "confusion_matrix": {
+          "tn": 5996,
+          "fp": 4,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 6000,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2000
+        }
+      },
+      "combined": {
+        "precision": 0.998,
+        "recall": 1.0,
+        "f1_score": 0.999,
+        "false_positive_rate": 0.0007,
+        "false_positives": 4,
+        "confusion_matrix": {
+          "tn": 5996,
+          "fp": 4,
+          "fn": 0,
+          "tp": 2000
+        }
+      }
+    }
+  },
+  "devices": {
+    "Smart Camera": {
+      "seed": 77777,
+      "test_samples": 300,
+      "normal_samples": 200,
+      "abnormal_samples": 100,
+      "ml_only": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1_score": 0.9524,
+        "false_positive_rate": 0.05,
+        "false_positives": 10,
+        "confusion_matrix": {
+          "tn": 190,
+          "fp": 10,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "combined": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1_score": 0.9524,
+        "false_positive_rate": 0.05,
+        "false_positives": 10,
+        "confusion_matrix": {
+          "tn": 190,
+          "fp": 10,
+          "fn": 0,
+          "tp": 100
+        }
+      }
+    },
+    "Smart Lock": {
+      "seed": 77777,
+      "test_samples": 300,
+      "normal_samples": 200,
+      "abnormal_samples": 100,
+      "ml_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "combined": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      }
+    },
+    "Temperature Sensor": {
+      "seed": 77777,
+      "test_samples": 300,
+      "normal_samples": 200,
+      "abnormal_samples": 100,
+      "ml_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "combined": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      }
+    },
+    "Smart Energy Meter": {
+      "seed": 77777,
+      "test_samples": 300,
+      "normal_samples": 200,
+      "abnormal_samples": 100,
+      "ml_only": {
+        "precision": 0.8065,
+        "recall": 1.0,
+        "f1_score": 0.8929,
+        "false_positive_rate": 0.12,
+        "false_positives": 24,
+        "confusion_matrix": {
+          "tn": 176,
+          "fp": 24,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "combined": {
+        "precision": 0.8065,
+        "recall": 1.0,
+        "f1_score": 0.8929,
+        "false_positive_rate": 0.12,
+        "false_positives": 24,
+        "confusion_matrix": {
+          "tn": 176,
+          "fp": 24,
+          "fn": 0,
+          "tp": 100
+        }
+      }
+    },
+    "Industrial Sensor": {
+      "seed": 77777,
+      "test_samples": 300,
+      "normal_samples": 200,
+      "abnormal_samples": 100,
+      "ml_only": {
+        "precision": 0.8264,
+        "recall": 1.0,
+        "f1_score": 0.905,
+        "false_positive_rate": 0.105,
+        "false_positives": 21,
+        "confusion_matrix": {
+          "tn": 179,
+          "fp": 21,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "rule_only": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "confusion_matrix": {
+          "tn": 200,
+          "fp": 0,
+          "fn": 0,
+          "tp": 100
+        }
+      },
+      "combined": {
+        "precision": 0.8264,
+        "recall": 1.0,
+        "f1_score": 0.905,
+        "false_positive_rate": 0.105,
+        "false_positives": 21,
+        "confusion_matrix": {
+          "tn": 179,
+          "fp": 21,
+          "fn": 0,
+          "tp": 100
+        }
+      }
+    }
+  }
+}

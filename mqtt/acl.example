@@ -1,0 +1,22 @@
+# Copy this file to mqtt/acl.local (or run `python -m mqtt.setup_device_auth`).
+# Least-privilege local development rules (Milestone B8 — Individual Device Auth):
+# - Backend subscriber: READ ONLY across authorized telemetry topics
+# - Each device:        WRITE ONLY to its own sentinel/devices/{device_id}/telemetry
+
+user sentinel_sub
+topic read sentinel/devices/+/telemetry
+
+user sentinel_dev_001
+topic write sentinel/devices/DEV-001/telemetry
+
+user sentinel_dev_002
+topic write sentinel/devices/DEV-002/telemetry
+
+user sentinel_dev_003
+topic write sentinel/devices/DEV-003/telemetry
+
+user sentinel_dev_004
+topic write sentinel/devices/DEV-004/telemetry
+
+user sentinel_dev_005
+topic write sentinel/devices/DEV-005/telemetry

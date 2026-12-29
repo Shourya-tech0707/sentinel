@@ -1,0 +1,59 @@
+/* Global design variables for SENTINEL */
+:root {
+  --color-primary: #0066FF;
+  --color-secondary: #00D4FF;
+  --color-background: #F0F7FF;
+  --color-text: #0F172A;
+  --color-accent: #8B5CF6;
+  --color-white: #FFFFFF;
+
+  /* Semantic simulated IoT status colors */
+  --status-startup: #0066FF;
+  --status-normal: #10B981;
+  --status-warning: #F59E0B;
+  --status-offline: #64748B;
+  --status-alert: #EF4444;
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* Basic CSS reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.5;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Consistent accessible keyboard focus indicator across all controls */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2.5px solid rgba(0, 102, 255, 0.72);
+  outline-offset: 2px;
+}
+
+/* Prevent smooth-scroll/transition overhead for reduced-motion users */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}

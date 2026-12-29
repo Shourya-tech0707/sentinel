@@ -1,0 +1,2 @@
+# Local MQTT dependency installed inside backend/.venv (Milestone 7.1)
+paho-mqtt==2.2.0

@@ -1,0 +1,4 @@
+# AI Anomaly Detection dependencies installed inside backend/.venv (Milestone B9)
+scikit-learn==1.10.0
+numpy==2.6.0
+joblib==1.6.0

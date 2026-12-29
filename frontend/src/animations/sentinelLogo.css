@@ -1,0 +1,336 @@
+/* Styles and animations for the reusable SentinelLogo component */
+
+.sentinel-logo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--logo-size, 196px);
+  height: var(--logo-size, 196px);
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  background: transparent;
+}
+
+.sentinel-logo__svg {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  display: block;
+}
+
+/* Soft radial blue and cyan glow behind the animated logo */
+.sentinel-logo__aura {
+  position: absolute;
+  inset: -8%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(0, 212, 255, 0.28) 0%,
+    rgba(0, 102, 255, 0.19) 34%,
+    rgba(139, 92, 246, 0.08) 58%,
+    transparent 74%
+  );
+  filter: blur(22px);
+  pointer-events: none;
+  z-index: 0;
+  animation: sentinel-aura-breathe 4.6s ease-in-out infinite;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Animated variant                                                           */
+/* -------------------------------------------------------------------------- */
+
+.sentinel-logo--animated .sentinel-logo__svg {
+  animation: sentinel-glow-breathe 4.6s ease-in-out infinite;
+}
+
+/* Track self-drawing using normalized pathLength="100" */
+.sentinel-logo--animated .sentinel-track {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation-name: sentinel-draw;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: forwards;
+}
+
+.sentinel-logo--animated .sentinel-track--main {
+  animation-duration: 1.25s;
+  animation-delay: 0.05s;
+}
+
+.sentinel-logo--animated .sentinel-track--upper,
+.sentinel-logo--animated .sentinel-track--lower {
+  animation-duration: 1.35s;
+  animation-delay: 0.2s;
+}
+
+.sentinel-logo--animated .sentinel-track--accent {
+  animation-duration: 1.1s;
+  animation-delay: 0.42s;
+}
+
+/* Travelling glowing signal pulses */
+.sentinel-logo--animated .sentinel-signals {
+  opacity: 0;
+  animation: sentinel-fade-in 0.7s ease 1.15s forwards;
+}
+
+.sentinel-logo--animated .sentinel-signal--main {
+  stroke-dasharray: 14 86;
+  stroke-dashoffset: 14;
+  animation: sentinel-signal-main 3.6s linear 1.15s infinite;
+}
+
+.sentinel-logo--animated .sentinel-signal--main-core {
+  stroke-dasharray: 7 93;
+  stroke-dashoffset: 10.5;
+  animation: sentinel-signal-core 3.6s linear 1.15s infinite;
+}
+
+.sentinel-logo--animated .sentinel-signal--upper {
+  stroke-dasharray: 11 89;
+  stroke-dashoffset: 11;
+  animation: sentinel-signal-upper 4.2s linear 1.4s infinite;
+}
+
+.sentinel-logo--animated .sentinel-signal--upper-core {
+  stroke-dasharray: 5 95;
+  stroke-dashoffset: 8;
+  animation: sentinel-signal-upper-core 4.2s linear 1.4s infinite;
+}
+
+.sentinel-logo--animated .sentinel-signal--lower {
+  stroke-dasharray: 11 89;
+  stroke-dashoffset: -89;
+  animation: sentinel-signal-lower 4.2s linear 1.65s infinite;
+}
+
+.sentinel-logo--animated .sentinel-signal--lower-core {
+  stroke-dasharray: 5 95;
+  stroke-dashoffset: -92;
+  animation: sentinel-signal-lower-core 4.2s linear 1.65s infinite;
+}
+
+.sentinel-logo--animated .sentinel-signal--accent-top,
+.sentinel-logo--animated .sentinel-signal--accent-bottom {
+  stroke-dasharray: 16 84;
+  stroke-dashoffset: 16;
+  animation: sentinel-signal-accent 4.6s linear 1.85s infinite;
+}
+
+/* Circuit connection nodes pop in gently after tracks reach them */
+.sentinel-logo--animated .sentinel-node {
+  opacity: 0;
+  transform: scale(0.6);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sentinel-node-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.sentinel-logo--animated .node-d1 {
+  animation-delay: 0.85s;
+}
+
+.sentinel-logo--animated .node-d2 {
+  animation-delay: 1.05s;
+}
+
+.sentinel-logo--animated .node-d3 {
+  animation-delay: 1.2s;
+}
+
+.sentinel-logo--animated .node-d4 {
+  animation-delay: 1.35s;
+}
+
+.sentinel-logo--animated .sentinel-core-halo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sentinel-core-breathe 3.6s ease-in-out 1.4s infinite;
+}
+
+.sentinel-logo--animated .sentinel-node-pulse {
+  animation: sentinel-node-glow 3.6s ease-in-out 1.5s infinite;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Static variant                                                             */
+/* -------------------------------------------------------------------------- */
+
+.sentinel-logo--static .sentinel-track {
+  stroke-dasharray: none;
+  stroke-dashoffset: 0;
+}
+
+.sentinel-logo--static .sentinel-node {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Keyframes                                                                  */
+/* -------------------------------------------------------------------------- */
+
+@keyframes sentinel-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes sentinel-fade-in {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sentinel-signal-main {
+  from {
+    stroke-dashoffset: 14;
+  }
+  to {
+    stroke-dashoffset: -86;
+  }
+}
+
+@keyframes sentinel-signal-core {
+  from {
+    stroke-dashoffset: 10.5;
+  }
+  to {
+    stroke-dashoffset: -89.5;
+  }
+}
+
+@keyframes sentinel-signal-upper {
+  from {
+    stroke-dashoffset: 11;
+  }
+  to {
+    stroke-dashoffset: -89;
+  }
+}
+
+@keyframes sentinel-signal-upper-core {
+  from {
+    stroke-dashoffset: 8;
+  }
+  to {
+    stroke-dashoffset: -92;
+  }
+}
+
+@keyframes sentinel-signal-lower {
+  from {
+    stroke-dashoffset: -89;
+  }
+  to {
+    stroke-dashoffset: 11;
+  }
+}
+
+@keyframes sentinel-signal-lower-core {
+  from {
+    stroke-dashoffset: -92;
+  }
+  to {
+    stroke-dashoffset: 8;
+  }
+}
+
+@keyframes sentinel-signal-accent {
+  from {
+    stroke-dashoffset: 16;
+  }
+  to {
+    stroke-dashoffset: -84;
+  }
+}
+
+@keyframes sentinel-node-in {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes sentinel-glow-breathe {
+  0%,
+  100% {
+    filter: drop-shadow(0 6px 14px rgba(0, 102, 255, 0.14));
+  }
+  50% {
+    filter: drop-shadow(0 8px 22px rgba(0, 212, 255, 0.28));
+  }
+}
+
+@keyframes sentinel-aura-breathe {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes sentinel-core-breathe {
+  0%,
+  100% {
+    transform: scale(0.92);
+    fill-opacity: 0.14;
+  }
+  50% {
+    transform: scale(1.22);
+    fill-opacity: 0.34;
+  }
+}
+
+@keyframes sentinel-node-glow {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Accessibility: respect reduced-motion preferences                          */
+/* -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .sentinel-logo--animated .sentinel-logo__svg,
+  .sentinel-logo--animated .sentinel-logo__aura,
+  .sentinel-logo--animated .sentinel-track,
+  .sentinel-logo--animated .sentinel-signal,
+  .sentinel-logo--animated .sentinel-node,
+  .sentinel-logo--animated .sentinel-core-halo,
+  .sentinel-logo--animated .sentinel-node-pulse {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .sentinel-logo--animated .sentinel-track {
+    stroke-dashoffset: 0;
+  }
+
+  .sentinel-logo--animated .sentinel-node {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  .sentinel-logo--animated .sentinel-signals {
+    display: none;
+  }
+
+  .sentinel-logo--animated .sentinel-logo__aura {
+    opacity: 0.45;
+    transform: none;
+  }
+}
