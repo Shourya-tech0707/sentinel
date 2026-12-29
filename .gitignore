@@ -79,3 +79,4 @@ backend/database/*.db*
 
 # Generated locally by the training command
 ai_engine/models/*.joblib
+/web/

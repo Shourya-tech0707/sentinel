@@ -131,8 +131,8 @@ export default function LoginPage({
             <h1 id="access-title">{registering ? 'Create account' : 'Welcome back'}</h1>
             <p>
               {registering
-                ? 'Register a real local SENTINEL account backed by FastAPI and SQLite.'
-                : 'Sign in to your SENTINEL account, or try Explore demo.'}
+                ? 'Create an account to register and monitor your devices.'
+                : 'Sign in to manage your devices and review alerts.'}
             </p>
 
             {backendUnavailable && (
@@ -272,6 +272,7 @@ export default function LoginPage({
               </button>
             </form>
 
+            {onExploreDemo && (
             <button
               type="button"
               className="access-preview"
@@ -280,6 +281,7 @@ export default function LoginPage({
             >
               Explore demo →
             </button>
+            )}
 
             <p className="access-switch">
               {registering ? 'Already have an account? ' : 'New to SENTINEL? '}
@@ -290,7 +292,7 @@ export default function LoginPage({
           </section>
         </div>
       </main>
-      <Footer onReplay={onReplay} />
+      {onExploreDemo && <Footer onReplay={onReplay} />}
     </div>
   )
 }

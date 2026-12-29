@@ -12,12 +12,14 @@ import LoginPage from './pages/LoginPage.jsx'
 import { fetchCurrentUser, performLogout } from './services/authService.js'
 import './styles/site.css'
 
+const hosted = import.meta.env.VITE_ACCOUNT_ONLY === 'true'
 const MODE_STORAGE_KEY = 'sentinel.session.mode'
 
 // Code-split authenticated dashboard (includes Recharts) so public pages load faster
 const DashboardPage = lazy(() => import('./pages/DashboardPage.jsx'))
 
 function hasCompletedIntro() {
+  if (hosted) return true
   try {
     return window.sessionStorage.getItem(INTRO_STORAGE_KEY) === 'true'
   } catch {
@@ -26,6 +28,7 @@ function hasCompletedIntro() {
 }
 
 function getStoredMode() {
+  if (hosted) return null
   try {
     return window.sessionStorage.getItem(MODE_STORAGE_KEY)
   } catch {
@@ -243,7 +246,7 @@ function AppShell() {
     ) : (
       <LoginPage
         onBackendSignIn={handleBackendSignIn}
-        onExploreDemo={handleExploreDemo}
+        onExploreDemo={hosted ? undefined : handleExploreDemo}
         backendUnavailable={backendUnavailable}
         onRetryBackend={checkSession}
         onReplay={handleReplayIntro}
@@ -332,16 +335,19 @@ function AppShell() {
           <ScrollToTop />
 
           {/* Use public floating Navbar only on public routes; /dashboard uses its own sidebar + topbar */}
-          {!isDashboardRoute && <Navbar signedIn={Boolean(profile)} />}
+          {!hosted && !isDashboardRoute && <Navbar signedIn={Boolean(profile)} />}
 
           <div key={location.pathname} className="route-transition">
             <Routes>
+              {hosted && <Route path="*" element={<Navigate to="/login" replace />} />}
+              {!hosted && <>
               <Route path="/" element={<HomePage onReplay={handleReplayIntro} />} />
               <Route path="/about" element={<AboutPage onReplay={handleReplayIntro} />} />
               <Route path="/devices" element={<DevicesPage onReplay={handleReplayIntro} />} />
+              <Route path="*" element={<Navigate to="/" replace />} />
+              </>}
               <Route path="/login" element={loginElement} />
               <Route path="/dashboard" element={dashboardElement} />
-              <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </div>
         </>
