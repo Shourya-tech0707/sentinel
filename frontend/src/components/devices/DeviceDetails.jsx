@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import VirtualReading from './VirtualReading.jsx'
 import { createPortal } from 'react-dom'
 import {
   INCIDENT_RISK_META,
@@ -400,6 +401,9 @@ function DeviceDetails({
           {/* Live Readings (real backend telemetry OR simulated readings) */}
           {activeDevice.isBackendDevice ? (
             <div className="b11-telemetry-section">
+              {import.meta.env.VITE_ACCOUNT_ONLY === 'true' && (
+                <VirtualReading key={activeDevice.id} deviceId={activeDevice.id} />
+              )}
               <div className="b11-telemetry-head">
                 <h3 className="dev-drawer__section-title">Latest Device Readings</h3>
                 {telemetrySummary && (

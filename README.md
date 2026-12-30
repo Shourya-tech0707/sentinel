@@ -21,7 +21,7 @@ SENTINEL tracks five simulated IoT devices. A user can see when a device stops r
 
 **Choose a version**
 
-- The hosted app uses FastAPI and persistent SQLite storage. Create a new account to register devices. Devices stay offline until a telemetry source is configured. The hosted instance has no MQTT feed. For the full monitoring pipeline, follow the local setup below.
+- The hosted app uses FastAPI and persistent SQLite storage. Create a new account to register devices. Under **My Devices**, add a device, open **Explore Device** and choose **Normal reading** or **Unusual reading**. Each click sends one synthetic event through a private Mosquitto broker for analysis. The reading is stored in your account and may trigger an alert. Devices return to offline after reporting stops. The hosted broker has no public hardware endpoint. For the full monitoring pipeline, follow the local setup below.
 
 - The GitHub Pages demo runs in your browser with sample data. Use fictional details. The files at the repository root keep this earlier demo available.
 - The full project runs locally. React talks to FastAPI, Mosquitto carries authenticated readings, and SQLite stores device and alert history. The simulator and models run without physical hardware.

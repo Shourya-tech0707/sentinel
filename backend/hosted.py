@@ -1,6 +1,7 @@
 """Serve the account-only web build and API from the same HTTPS origin."""
 import os
 from pathlib import Path
+from contextlib import asynccontextmanager
 
 from starlette.applications import Starlette
 from starlette.responses import FileResponse
@@ -21,8 +22,33 @@ async def index(request):
     return FileResponse(web / "index.html", headers={"Cache-Control": "no-cache"})
 
 
+from services.virtual_readings import private_broker, router
+
+if os.getenv("SENTINEL_PRIVATE_BROKER") == "1":
+    api.include_router(router)
+
+
+@asynccontextmanager
+async def hosted_lifespan(_):
+    if os.getenv("SENTINEL_PRIVATE_BROKER") == "1":
+        # Warm each trained pipeline before accepting the first MQTT request.
+        from services.telemetry_service import _get_default_detector
+        from iot_simulator.config import SUPPORTED_DEVICE_TYPES, DeviceConfig
+        from iot_simulator.devices import create_device
+        detector = _get_default_detector()
+        for kind in SUPPORTED_DEVICE_TYPES:
+            sensor = create_device(DeviceConfig("startup", "Startup check", kind))
+            sensor.start()
+            result = detector.predict(kind, sensor.generate_telemetry()["readings"])
+            if result.ml_anomaly is None:
+                raise RuntimeError(f"Model unavailable for {kind}")
+    with private_broker():
+        async with lifespan(api):
+            yield
+
+
 app = Starlette(
-    lifespan=lambda _: lifespan(api),
+    lifespan=hosted_lifespan,
     routes=[
         Mount("/api", app=api),
         *[Route(path, index) for path in ("/", "/login", "/dashboard")],

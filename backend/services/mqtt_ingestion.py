@@ -14,6 +14,7 @@
 
 from __future__ import annotations
 
+from contextlib import contextmanager
 import os
 import queue
 import sys
@@ -89,6 +90,8 @@ class MqttIngestionService:
         self._last_log_at = 0.0
         self._lock = threading.Lock()
 
+        self._pending = {}
+
         # Safe counters (no credentials or raw payloads)
         self.accepted_count = 0
         self.duplicate_count = 0
@@ -132,6 +135,18 @@ class MqttIngestionService:
             with self._lock:
                 self.dropped_count += 1
 
+    @contextmanager
+    def authorize_event(self, message, target):
+        """Allow one server-generated event only during its publish request."""
+        key = (message["device_id"], message["event_id"])
+        with self._lock:
+            self._pending[key] = target
+        try:
+            yield
+        finally:
+            with self._lock:
+                self._pending.pop(key, None)
+
     def _process_one(self, topic: str, payload: bytes | str, received_at: datetime) -> None:
         try:
             validated = validate_telemetry_payload(
@@ -147,10 +162,13 @@ class MqttIngestionService:
         # Dedicated SQLAlchemy session per background message (never shared across threads)
         db = self._session_factory()
         try:
+            source = validated["device_id"]
+            with self._lock:
+                target = self._pending.get((source, validated["event_id"]))
             outcome = ingest_telemetry_event(
                 db,
                 validated,
-                mappings=self._mappings,
+                mappings={source: target} if target else self._mappings,
                 topic=topic,
                 received_at=received_at,
             )
@@ -174,7 +192,12 @@ class MqttIngestionService:
                 if item is _SENTINEL_STOP:
                     return
                 topic, payload, received_at = item
-                self._process_one(topic, payload, received_at)
+                try:
+                    self._process_one(topic, payload, received_at)
+                except Exception:
+                    with self._lock:
+                        self.error_count += 1
+                    self._log_throttled("[SENTINEL MQTT] Event processing failed.")
             finally:
                 self._queue.task_done()
 
@@ -265,7 +288,7 @@ class MqttIngestionService:
                 if self._explicit_mappings is not None
                 else load_device_mappings()
             )
-            if not self._mappings:
+            if not self._mappings and os.getenv("SENTINEL_PRIVATE_BROKER") != "1":
                 self.mapping_warning = (
                     "MQTT telemetry ingestion is enabled, but no valid device mappings are configured. "
                     "Incoming telemetry will be rejected until SENTINEL_MQTT_DEVICE_MAPPINGS points to a valid mapping file."
